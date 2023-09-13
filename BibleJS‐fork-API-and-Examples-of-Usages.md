@@ -145,9 +145,9 @@ A `Range` instance represents a reference to a range of Bible verses. Internally
     var range = new Range(start, end);
     // returns a Range instance that represents Genesis 1:1-2:1
 
-### Instance Methods
 
-#### distance()
+
+### distance()
 
 Calculates the "distance" the Range covers. Returns an object that includes the number of verses, chapters, and books in the Range:
 
